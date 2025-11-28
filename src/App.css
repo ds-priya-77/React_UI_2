@@ -1,0 +1,60 @@
+
+
+body {
+  background-color: black;
+}
+
+.slider {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  margin-top: 50px;
+}
+
+.slide-track {
+  display: inline-flex; 
+  animation: scroll 14s linear infinite;
+  gap: 50px; 
+}
+
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px; 
+  font-size: 22px;
+  color: white;
+  font-family: sans-serif;
+}
+
+.logo img {
+  height: 40px;
+  width: auto;
+}
+
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.slider .logo {
+  width: 60px;
+  height: 30px;
+  margin-right: 20px; 
+}
+.headerText {
+  text-decoration: none; 
+  color: black;
+}
+
+.headerText:hover {
+  text-decoration: underline; 
+}
+
+body, html {
+  overflow-x: hidden; 
+}
